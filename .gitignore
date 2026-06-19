@@ -1,0 +1,14 @@
+.venv/
+data/pdfs/*
+!data/pdfs/.gitkeep
+data/chroma/*
+!data/chroma/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+docs/*
+deepbugtriage/*
+StructuralQualityGaps_files/*
+.idea/*
+data/chroma/.gitkeep
+data/pdfs/.gitkeep

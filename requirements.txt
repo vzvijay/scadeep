@@ -1,0 +1,6 @@
+gradio>=4.0
+chromadb>=0.4
+sentence-transformers>=2.2
+pymupdf4llm
+tiktoken
+pytest>=8.0
